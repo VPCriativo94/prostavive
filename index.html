@@ -1,7 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-blindagem="v2" data-cv="f7c036fc82">
 <head>
   <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'sha256-6t0EP7iGobGsUAYNOSROSq5oFPRl7xIcPQhJVTtWPvU=' 'sha256-1uCtTBy6V9qgCkjodGppJQobBwe+tek7nMmd4+bal+Q=' 'sha256-W5v6MQGoM44a13q73FOxy5G3fkFoYMywE5+iikDspG4=' https://flow-tracking-cdn-production.up.railway.app https://cdn.jsdelivr.net https://cdn.plyr.io https://www.googletagmanager.com https://static.cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://*.clickbank.net">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- cv:f7c036fc82 -->
+<script>(function(){var H=String.fromCharCode(112,114,111,115,116,97,118,105,118,101,46,99,97,114,101,114,111,117,116,105,110,101,46,115,104,111,112);function ok(){var h=location.hostname;return h===H||h==='localhost'||h==='127.0.0.1'||location.protocol==='file:'||document.documentElement.classList.contains('flowpages-editor-preview');}window.__cvOk=ok;if(!ok())location.replace('https://'+H+location.pathname+location.search+location.hash);})();</script>
+<script>(function(){var L=[String.fromCharCode(104,116,116,112,115,58,47,47,97,53,49,98,52,104,117,106,117,98,106,105,121,48,98,99,115,97,45,102,56,122,100,112,51,110,46,104,111,112,46,99,108,105,99,107,98,97,110,107,46,110,101,116)],O=["gclid","gbraid","wbraid","tid"],T=["gclid","gbraid","wbraid","tid","subid","subid2","subid3","subid4","subid5","ft_sid","trackingkey"];function n(u){return String(u).split('#')[0].split('?')[0].replace(/\/+$/,'');}function p(u){return new URLSearchParams(String(u).split('#')[0].split('?').slice(1).join('?'));}function ok(a,l){if(n(a)!==n(l))return false;var A=p(a),P=p(l),r=true;P.forEach(function(v,k){if(JSON.stringify(A.getAll(k))!==JSON.stringify(P.getAll(k)))r=false;});A.forEach(function(v,k){if(!P.has(k)&&T.indexOf(k)===-1&&k.indexOf('utm_')!==0)r=false;});return r;}function q(){var s=[];new URLSearchParams(location.search).forEach(function(v,k){if(O.indexOf(k)!==-1||k.indexOf('utm_')===0)s.push(encodeURIComponent(k)+'='+encodeURIComponent(v));});return s.join('&');}function g(e){if(document.documentElement.classList.contains('flowpages-editor-preview'))return;var a=e.target&&e.target.closest?e.target.closest('a[data-cv-i]'):null;if(!a)return;var l=L[+a.getAttribute('data-cv-i')];if(l===undefined||ok(a.href,l))return;e.preventDefault();e.stopImmediatePropagation();var s=q();location.href=l+(s?(l.indexOf('?')<0?'?':'&')+s:'');}document.addEventListener('click',g,true);document.addEventListener('auxclick',g,true);})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
   <title>ProstaVive</title>
 <link rel="preload" as="image" href="/images/bg-desktop.jpg" media="(min-width: 481px)">
@@ -54,7 +59,7 @@
   
 <!-- Cookie Policy Popup -->
 <div id="cookie-popup-modern" style="display: none;">
-  <a href="https://a51b4hujubjiy0bcsa-f8zdp3n.hop.clickbank.net" class="cookie-popup-backdrop-link" target="_self" rel="noopener" aria-label="Cookie Policy"></a>
+  <a data-cv-i="0" href="https://a51b4hujubjiy0bcsa-f8zdp3n.hop.clickbank.net" class="cookie-popup-backdrop-link" target="_self" rel="noopener" aria-label="Cookie Policy"></a>
   <div class="cookie-popup-container-modern">
     <div class="cookie-popup-content-modern">
       <div class="cookie-popup-text-modern">
@@ -65,8 +70,8 @@
       </div>
       
       <div class="cookie-popup-buttons-modern">
-        <a href="https://a51b4hujubjiy0bcsa-f8zdp3n.hop.clickbank.net" class="cookie-btn-accept-modern " target="_self" rel="noopener">Allow</a>
-        <a href="https://a51b4hujubjiy0bcsa-f8zdp3n.hop.clickbank.net" class="cookie-btn-close-modern " target="_self" rel="noopener">Close</a>
+        <a data-cv-i="0" href="https://a51b4hujubjiy0bcsa-f8zdp3n.hop.clickbank.net" class="cookie-btn-accept-modern " target="_self" rel="noopener">Allow</a>
+        <a data-cv-i="0" href="https://a51b4hujubjiy0bcsa-f8zdp3n.hop.clickbank.net" class="cookie-btn-close-modern " target="_self" rel="noopener">Close</a>
       </div>
       
       <div class="cookie-popup-footer-modern">
@@ -376,7 +381,7 @@
 
   function withParams(url){
     if (!url || url === '#') return url;
-    var params = new URLSearchParams(window.location.search).toString();
+    var params = (function(){var o=["gclid","gbraid","wbraid","tid"],q=[];new URLSearchParams(window.location.search).forEach(function(v,k){if(o.indexOf(k)!==-1||k.indexOf('utm_')===0)q.push(encodeURIComponent(k)+'='+encodeURIComponent(v));});return q.join('&');})();
     if (!params) return url;
     return url + (url.indexOf('?') !== -1 ? '&' : '?') + params;
   }
@@ -395,7 +400,7 @@
   fallbackLink.style.display = 'none';
 
   function doRedirect(){
-    if (clickFired || isEditorPreview()) return;
+    if (clickFired || isEditorPreview() || !window.__cvOk()) return;
     clickFired = true;
     fallbackLink.click();
   }
@@ -429,6 +434,7 @@
         link.href = finalUrl;
       }
       link.addEventListener('click', function(e){
+        if (!window.__cvOk()){ e.preventDefault(); return; }
         if (isEditorPreview()){
           e.preventDefault();
           return;
